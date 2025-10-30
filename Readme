@@ -1,0 +1,29 @@
+Task: Identifying and Managing the Browser Extensions.
+
+Tools: Web Browser(Chrome, Firefox).
+
+Procedure:
+Step-1: Opened chrome and clicked on Extensions icon or we can visit url "chrome://extensions/"
+
+Step-2: Clicked on Manage Extensions, this will list the extensions which are installed on our system.
+
+Step-3: Clicked on the extension details and checked for the permissions which are granted to the application.
+
+Step-4: Clicked on site settings to know indetail permissions, security related information.
+
+Observation:
+1) Browser extensions sometimes request more permissions than they actually need which gives access to all tabs, browsing history, and sensitive user data which eventually leads to privacy risks.
+ 
+2) I found default extension which are added to my browser which include McAfree Antivirus software and Google docs offline.
+
+3) In the permission options of Google docs, found an option stating Google Chrome cannot prevent extensions from recording your browsing history, which clearly states google history is captured. 
+  Hence need to clear the cache and cookies for performance improvement of the browser.
+
+4) Checked every permission to know it the installed extension has any malicious activity in back grouund, but found none.
+
+Precautions:
+- Need to allow least privelege access which are necessary.
+- Check updates from the extension marketplace rather than third party extension installation.
+- Regular Review should be done to check if there is any unsual activity.
+
+
